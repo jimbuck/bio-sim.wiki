@@ -1,6 +1,6 @@
 ### Original Notes from June 2011
 
-#### Planned Feautures:
+#### Planned Features:
 - Landscape Generation
   - Pseudo-random generation of landscape using 2D Perlin noise
   - Ability to auto-fix certain water and land features (islands, lakes, etc.)
