@@ -1,0 +1,71 @@
+### Original Notes from June 2011:
+
+
+- Values:
+  - Movement:
+    - Multiplication factor
+    - Float 0-3, norm = 1
+  - Hiding:
+    - ?
+    - int 0-10
+  - Resource:
+    - Obtainable, usable object
+    - Type (stone, wood, dirt, water, etc…)
+- Block Types: 
+  - Elements:
+    - Grass
+      - Movement: 1
+      - Hiding: 2
+      - Resource: Dirt Used for building.
+    - Stone
+      - Movement: 1
+      - Hiding: 1
+      - Resource: Stone Used for building.
+    - Snow
+      - Movement: .7
+      - Hiding: 3
+      - Resource: ?
+    - Water
+      - Fresh
+        - Movement: .3
+        - Hiding: 2
+        - Resource: Freshwater
+        - Used for hydration.
+      - Salt
+        - Movement: .3
+        - Hiding: 3
+        - Resource: Saltwater
+          - ?
+    - Sand
+      - Movement: .8
+      - Hiding: 1
+      - Resource: Sand
+        - ?
+- Structures
+    - Natural
+      - Shallows
+        - Found underwater close to shore
+      - Cave
+        - Found by stone
+      - Hole
+        - Found anywhere
+      - Reef
+        - Found underwater in saltwater
+      - Pond
+        - Found anywhere except tundra and desert
+    - Man-made
+      - Room
+        - Single inhabitant
+        - Created according to organism
+      - Nest
+        - Multiple inhabitants
+        - Created according to organism
+        - Must be a family or all without family
+      - Community
+        - Collection of huts
+        - Must be same species and group
+        - Conquerable
+      - Colony
+        - Multiple communities
+        - Created from expansion of communities
+        - Conquerable through the conquering of the communities
